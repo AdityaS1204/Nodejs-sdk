@@ -1,0 +1,21 @@
+{
+  "name": "node-sdk",
+  "version": "0.1.0",
+  "description": "Inisightx sdk for nodejs",
+  "license": "ISC",
+  "author": "Aditya Singh",
+  "type": "module",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "main": "dist/index.cjs",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  }
+}
